@@ -1,0 +1,8 @@
+__pycache__
+microCode.mem
+test*.mem
+test*.txt
+ej2.asm
+herramientas/microCode.ops
+micro/.microOrgaSmall.circ.autosave
+.vscode

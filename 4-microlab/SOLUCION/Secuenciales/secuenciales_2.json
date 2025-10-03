@@ -1,0 +1,12 @@
+{ signal: [
+    { name: "clk", wave: 'l.h.l.h.l.' },
+    {},
+    { name: "input_bit", wave: '03...0....' },
+    { name: "en_input_bit", wave: '03...0....' },
+    {},
+    { name: "w_r1", wave: '03...0....' },
+    {},
+    { name: "Data R0",    wave: "z.........",  data: ["R0"] },
+    { name: "Data R1",    wave: "z.3.......",  data: ["R1"] },
+    { name: "Data R2",    wave: "z.........",  data: ["R2"] },
+]}

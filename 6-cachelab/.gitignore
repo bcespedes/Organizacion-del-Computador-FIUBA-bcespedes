@@ -1,0 +1,6 @@
+*.pyc
+*.o
+cachesim
+tracefile.xex
+blowfish.xex
+adpcm.xex
